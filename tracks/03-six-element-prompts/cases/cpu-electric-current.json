@@ -1,0 +1,24 @@
+{
+    "title": "The Journey of Electric Current",
+    "concept": "A stunning educational journey that guides university students through the heart of a CPU on a circuit board. The camera transitions from a macro view of the CPU down into the microscopic world inside, following an electric current as it travels through various transistors, visualizing how signals flow and logic is processed on a chip.",
+    "aspect_ratio": "16:9",
+    "prompts": {
+        "video_prompt": "Begin with a high-resolution shot of a circuit board, focusing on the central CPU chip. The camera seamlessly zooms in until it visually penetrates the CPU package, revealing the inner microscopic structures. Following a glowing electric current, viewers are taken on a thrilling first-person journey as the current flows along metallic paths, passing through gates, silicon channels, and an array of transistors. Each transistor switches on and off, opening and closing like futuristic gateways as the current races through the logic circuits. The environment feels dynamic and electrifying, filled with pulses of light, glowing pathways, and moving charges to illustrate real-time electronic activity. End by zooming back out to the original circuit board, highlighting the complex beauty of modern CPU architecture.",
+        "photo_prompt": "A dynamic close-up shot, visualizing a glowing electric current weaving through a CPU's internal layers, passing bright transistors and microcircuits. The atmosphere is futuristic, detailed, and highly educational, with light trails and electronic effects showing the flow of energy at the microscopic level."
+    },
+    "camera_details": {
+        "camera_type": "Virtual Macro FPV",
+        "lens": "Extreme close-up virtual lens",
+        "motion": "Smooth inward zoom transitioning to electrifying FPV flow",
+        "aperture": "f/3.5 for microscopic details",
+        "shutter_speed": "1/200s to capture crisp electronic motion",
+        "iso": "100 for crisp clarity",
+        "color_grade": "Cool blue and electric neon accents with high contrast to emphasize energy and circuitry."
+    },
+    "ending_sequence": {
+        "text": "Unlocking the Power of Circuits",
+        "font": "Sleek technical sans-serif",
+        "animation": "Text appears in sync with pulsing light, then fades as the camera exits the CPU view.",
+        "audio_cue": "Electronic hums and pulses rise, ending with a clear, resonant synth note."
+    }
+}
