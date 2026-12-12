@@ -66,9 +66,10 @@
 | 🌟 [**主線 01：從點子到成片**](tracks/01-story-method-petri/README.md) | 完整流程：故事設計 → 起始畫面與角色一致 → 10 秒接龍 → 串接、配樂、發佈 | 《培養皿的天邊》（60 秒、含配樂） | ⭐⭐⭐ |
 | 🦅 [支線 02：10 秒接龍技巧](tracks/02-chain-technique-eagle/README.md) | 接龍的原理、「穿插空鏡」的分鏡順序、壞鏡頭怎麼修 | 淡水老鷹（60 秒、無配樂、無故事設計） | ⭐⭐ |
 | 🧩 [支線 03：六要素 prompt](tracks/03-six-element-prompts/README.md) | 把「一個鏡頭」寫成 AI 看得懂的英文 prompt；JSON 寫法；三層合體走查 | 啤酒廣告、CPU 電流之旅、哭泣長頸鹿（3 個 JSON） | ⭐ |
+| 🧸 [**視覺語言技巧**](docs/aesthetics-visual-language.md) | 比提示詞更重要的審美：造型、色彩、材質、構圖；可複用畫風提示詞 | 受 HaileyAILabs 啟發的精選畫風 | ⭐ |
 | 🤖 [DIRECTOR.md](DIRECTOR.md) | 讓你的 AI 當導演，帶你走完整流程 | 以《培養皿》為範例 | ⭐（貼一句話） |
 
-共用文件：[ffmpeg：抽最後一格與串接](docs/ffmpeg-stitching.md)・[配樂：原創合成與響度](docs/music.md)・[發佈到 X 與 Threads（附官方規格）](docs/publish-x-threads.md)
+共用文件：[ffmpeg：抽最後一格與串接](docs/ffmpeg-stitching.md)・[配樂：原創合成與響度](docs/music.md)・[發佈到 X 與 Threads（附官方規格）](docs/publish-x-threads.md)・[視覺語言技巧](docs/aesthetics-visual-language.md)
 
 ## 自己動手（不靠 AI 導演）
 
@@ -105,7 +106,7 @@ tracks/
   01-story-method-petri/     主線：故事＋鏡頭＋接龍＋成片（含成片、關鍵畫面、prompts）
   02-chain-technique-eagle/  支線：接龍技巧（淡水老鷹）
   03-six-element-prompts/    支線：六要素 prompt 與三個 JSON 案例
-docs/                        共用：ffmpeg、配樂、X／Threads 發佈
+docs/                        共用：ffmpeg、配樂、X／Threads 發佈、視覺語言技巧
 scripts/                     chain_lastframe.sh  concat.sh  reframe_for_social.sh  loudnorm_mux.sh  compose_score.py  sync_skill.sh
 assets/                      README 用的預覽圖
 ```
